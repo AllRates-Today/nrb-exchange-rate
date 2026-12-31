@@ -32,54 +32,54 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Nepal Rastra Bank — 44 rates. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Nepal Rastra Bank — 44 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | NPR | buy | 40.68 |
-| AED | NPR | sell | 40.84 |
-| AUD | NPR | buy | 97.47 |
-| AUD | NPR | sell | 97.86 |
-| BHD | NPR | buy | 396.29 |
-| BHD | NPR | sell | 397.88 |
-| CAD | NPR | buy | 104.08 |
-| CAD | NPR | sell | 104.5 |
-| CHF | NPR | buy | 172.74 |
-| CHF | NPR | sell | 173.43 |
-| CNY | NPR | buy | 22.39 |
-| CNY | NPR | sell | 22.48 |
-| DKK | NPR | buy | 21.33 |
-| DKK | NPR | sell | 21.42 |
-| EUR | NPR | buy | 159.43 |
-| EUR | NPR | sell | 160.07 |
-| GBP | NPR | buy | 191.09 |
-| GBP | NPR | sell | 191.85 |
-| HKD | NPR | buy | 19.06 |
-| HKD | NPR | sell | 19.14 |
+| AED | NPR | buy | 40.73 |
+| AED | NPR | sell | 40.89 |
+| AUD | NPR | buy | 96.95 |
+| AUD | NPR | sell | 97.34 |
+| BHD | NPR | buy | 396.74 |
+| BHD | NPR | sell | 398.33 |
+| CAD | NPR | buy | 103.63 |
+| CAD | NPR | sell | 104.04 |
+| CHF | NPR | buy | 172.41 |
+| CHF | NPR | sell | 173.1 |
+| CNY | NPR | buy | 22.45 |
+| CNY | NPR | sell | 22.54 |
+| DKK | NPR | buy | 21.23 |
+| DKK | NPR | sell | 21.32 |
+| EUR | NPR | buy | 158.72 |
+| EUR | NPR | sell | 159.36 |
+| GBP | NPR | buy | 190.09 |
+| GBP | NPR | sell | 190.85 |
+| HKD | NPR | buy | 19.08 |
+| HKD | NPR | sell | 19.15 |
 | INR | NPR | buy | 1.6 |
 | INR | NPR | sell | 1.6015 |
-| JPY | NPR | buy | 0.918 |
-| JPY | NPR | sell | 0.922 |
-| KRW | NPR | buy | 0.1124 |
-| KRW | NPR | sell | 0.1128 |
-| KWD | NPR | buy | 481.69 |
-| KWD | NPR | sell | 483.62 |
-| MYR | NPR | buy | 35.92 |
-| MYR | NPR | sell | 36.07 |
-| OMR | NPR | buy | 388.1 |
-| OMR | NPR | sell | 389.66 |
-| QAR | NPR | buy | 40.99 |
-| QAR | NPR | sell | 41.15 |
-| SAR | NPR | buy | 39.81 |
-| SAR | NPR | sell | 39.97 |
-| SEK | NPR | buy | 14.22 |
-| SEK | NPR | sell | 14.28 |
-| SGD | NPR | buy | 114.98 |
-| SGD | NPR | sell | 115.44 |
+| JPY | NPR | buy | 0.921 |
+| JPY | NPR | sell | 0.925 |
+| KRW | NPR | buy | 0.1122 |
+| KRW | NPR | sell | 0.1127 |
+| KWD | NPR | buy | 482 |
+| KWD | NPR | sell | 483.94 |
+| MYR | NPR | buy | 35.89 |
+| MYR | NPR | sell | 36.04 |
+| OMR | NPR | buy | 388.55 |
+| OMR | NPR | sell | 390.1 |
+| QAR | NPR | buy | 41.04 |
+| QAR | NPR | sell | 41.2 |
+| SAR | NPR | buy | 39.86 |
+| SAR | NPR | sell | 40.02 |
+| SEK | NPR | buy | 14.14 |
+| SEK | NPR | sell | 14.2 |
+| SGD | NPR | buy | 114.92 |
+| SGD | NPR | sell | 115.38 |
 | THB | NPR | buy | 4.4 |
 | THB | NPR | sell | 4.42 |
-| USD | NPR | buy | 149.42 |
-| USD | NPR | sell | 150.02 |
+| USD | NPR | buy | 149.59 |
+| USD | NPR | sell | 150.19 |
 
 </details>
 
